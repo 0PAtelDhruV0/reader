@@ -1,6 +1,6 @@
 {
-  "id": "499084",
-  "hour_utc": "2026-12-08T04:00:00Z",
+  "id": "499096",
+  "hour_utc": "2026-12-08T16:00:00Z",
   "title": "La bibliothèque du quartier",
   "title_en": "The neighborhood library",
   "level": "B1–B2",
@@ -10,12 +10,12 @@
       "en": "A library is much more than a place to borrow books. It is also a quiet place where everyone can learn, work and meet others. Its role remains important even in an age when so much information is available online."
     },
     {
-      "fr": "Chaque jeudi, un père accompagne sa fille à l'heure du conte. Pendant qu'elle écoute les histoires, il découvre des livres sur la cuisine et l'histoire locale. Peu à peu, la visite à la bibliothèque devient leur rendez-vous préféré de la semaine.",
-      "en": "Every Thursday, a father takes his daughter to story time. While she listens to stories, he discovers books about cooking and local history. Little by little, the library visit becomes their favorite weekly appointment."
-    },
-    {
       "fr": "Un groupe d'étudiants cherchait un endroit pour préparer un examen important. À la bibliothèque, ils ont réservé une salle, partagé leurs notes et expliqué les sujets difficiles à tour de rôle. Le cadre tranquille les a aidés à rester concentrés.",
       "en": "A group of students was looking for a place to prepare for an important exam. At the library, they reserved a room, shared notes and took turns explaining difficult topics. The quiet setting helped them stay focused."
+    },
+    {
+      "fr": "Après son arrivée dans une nouvelle ville, Sofia a découvert la bibliothèque près de chez elle. Elle y a trouvé des romans faciles en français, des journaux et des activités gratuites. Les bibliothécaires lui ont conseillé des ressources adaptées à son niveau.",
+      "en": "After arriving in a new city, Sofia discovered the library near her home. She found easy French novels, newspapers and free activities there. The librarians recommended resources suited to her level."
     },
     {
       "fr": "Lire régulièrement développe le vocabulaire, l'imagination et la capacité à comprendre des idées nouvelles. Il n'est pas nécessaire de terminer un livre par semaine : quelques pages par jour peuvent déjà enrichir nos connaissances.",
@@ -30,6 +30,6 @@
       "en": "For me, protecting these places means giving more opportunities to the whole community."
     }
   ],
-  "word_count": 205,
+  "word_count": 206,
   "unique_hours_before_repeat": 216
 }
