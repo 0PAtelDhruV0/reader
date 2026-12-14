@@ -1,35 +1,35 @@
 {
-  "id": "499212",
-  "hour_utc": "2026-12-13T12:00:00Z",
-  "title": "Une journée sans téléphone",
-  "title_en": "A day without a phone",
+  "id": "499228",
+  "hour_utc": "2026-12-14T04:00:00Z",
+  "title": "La bibliothèque du quartier",
+  "title_en": "The neighborhood library",
   "level": "B1–B2",
   "paragraphs": [
     {
-      "fr": "Aujourd'hui, le téléphone accompagne presque tous les moments de notre vie. On l'utilise pour communiquer, trouver son chemin et regarder les nouvelles. Pourtant, il est parfois utile de passer quelques heures sans écran pour observer ce qui se passe autour de nous.",
-      "en": "Today, the phone accompanies almost every moment of our lives. We use it to communicate, find our way and check the news. Yet sometimes it is useful to spend a few hours without a screen and notice what is happening around us."
+      "fr": "Une bibliothèque est bien plus qu'un endroit où l'on emprunte des livres. C'est aussi un lieu calme où chacun peut apprendre, travailler et rencontrer d'autres personnes. Son rôle reste important, même à une époque où beaucoup d'informations sont disponibles sur Internet.",
+      "en": "A library is much more than a place to borrow books. It is also a quiet place where everyone can learn, work and meet others. Its role remains important even in an age when so much information is available online."
     },
     {
-      "fr": "Samedi dernier, j'ai laissé mon téléphone à la maison avant de partir me promener. Au début, j'avais peur de manquer un message important. Puis j'ai remarqué les couleurs des arbres, les conversations dans la rue et les petits commerces que je ne voyais jamais.",
-      "en": "Last Saturday, I left my phone at home before going for a walk. At first, I was afraid of missing an important message. Then I noticed the colors of the trees, conversations in the street and small shops I had never really seen."
+      "fr": "Chaque jeudi, un père accompagne sa fille à l'heure du conte. Pendant qu'elle écoute les histoires, il découvre des livres sur la cuisine et l'histoire locale. Peu à peu, la visite à la bibliothèque devient leur rendez-vous préféré de la semaine.",
+      "en": "Every Thursday, a father takes his daughter to story time. While she listens to stories, he discovers books about cooking and local history. Little by little, the library visit becomes their favorite weekly appointment."
     },
     {
-      "fr": "Un dimanche, deux amis ont décidé de cuisiner ensemble sans consulter leurs écrans. Ils ont cherché les ingrédients dans les placards, modifié une recette et parlé de leurs souvenirs d'enfance. Le repas n'était pas parfait, mais ils ont passé un excellent moment.",
-      "en": "One Sunday, two friends decided to cook together without checking their screens. They looked for ingredients in the cupboards, changed a recipe and talked about childhood memories. The meal was not perfect, but they had a wonderful time."
+      "fr": "Un groupe d'étudiants cherchait un endroit pour préparer un examen important. À la bibliothèque, ils ont réservé une salle, partagé leurs notes et expliqué les sujets difficiles à tour de rôle. Le cadre tranquille les a aidés à rester concentrés.",
+      "en": "A group of students was looking for a place to prepare for an important exam. At the library, they reserved a room, shared notes and took turns explaining difficult topics. The quiet setting helped them stay focused."
     },
     {
-      "fr": "Il est difficile de changer ses habitudes du jour au lendemain. Cependant, un petit geste peut avoir un effet important. Éteindre les notifications pendant un repas ou une promenade permet souvent de mieux écouter les autres et de se sentir plus calme.",
-      "en": "It is hard to change our habits overnight. However, a small step can make a big difference. Turning off notifications during a meal or a walk often helps us listen to others better and feel calmer."
+      "fr": "Lire régulièrement développe le vocabulaire, l'imagination et la capacité à comprendre des idées nouvelles. Il n'est pas nécessaire de terminer un livre par semaine : quelques pages par jour peuvent déjà enrichir nos connaissances.",
+      "en": "Reading regularly develops vocabulary, imagination and the ability to understand new ideas. There is no need to finish a book every week: a few pages a day can already enrich our knowledge."
     },
     {
-      "fr": "Cette expérience ne signifie pas que la technologie est mauvaise. Elle montre simplement que notre attention est précieuse. En choisissant les moments où nous utilisons nos appareils, nous pouvons profiter des avantages du numérique sans oublier le monde réel.",
-      "en": "This experience does not mean that technology is bad. It simply shows that our attention is precious. By choosing when we use our devices, we can enjoy the benefits of technology without forgetting the real world."
+      "fr": "Les bibliothèques permettent à des personnes de milieux différents d'accéder aux mêmes ressources. On peut y consulter des documents, utiliser un ordinateur ou participer à un atelier sans avoir besoin de dépenser beaucoup d'argent.",
+      "en": "Libraries allow people from different backgrounds to access the same resources. You can consult documents, use a computer or attend a workshop without needing to spend much money."
     },
     {
-      "fr": "À mon avis, il ne faut pas abandonner son téléphone, mais apprendre à décider quand il mérite notre attention. Une heure de liberté peut déjà faire du bien.",
-      "en": "In my opinion, we should not give up our phones, but learn to decide when they deserve our attention. Even one hour of freedom can feel good."
+      "fr": "Il suffit parfois de pousser la porte d'une bibliothèque pour découvrir un nouvel intérêt.",
+      "en": "Sometimes all it takes is opening a library door to discover a new interest."
     }
   ],
-  "word_count": 237,
+  "word_count": 204,
   "unique_hours_before_repeat": 216
 }
